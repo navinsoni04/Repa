@@ -1,6 +1,6 @@
 # MS Jewellers — deploy guide
 
-Admin account (only this email can use the dashboard): navinkumarsoni04@gmail.com
+Admin account (only this email can use the dashboard): praweenkumarsoni012@gmail.com
 It is set in `netlify/lib/config.mjs` (not an env variable, not a secret).
 
 ## 1. Upload the project (NOT drag & drop)
